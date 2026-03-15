@@ -30,6 +30,14 @@ function Bai1_FetchUsers() {
             setResult(data);
         }
         fecthData();
+
+        // async function fecthData() {
+        //     const res = await fetch("https://jsonplaceholder.typicode.com/users");
+        //     const data = await res.json();
+        //     setResult(data);
+        //như nhau nhưng cách viết trên gọn hơn
+        // }
+        // fecthData();
     }, []);
 
     return (

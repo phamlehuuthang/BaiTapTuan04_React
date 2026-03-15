@@ -7,12 +7,12 @@ import Bai4_SearchFilter from './component/Bai4_SearchFilter';
 import Bai5_CRUD from './component/Bai5_CRUD';
 
 function App() {
-  const [page, setPage] = useState(null);
+  const [page, setPage] = useState("bai1");
 
   return (
     <>
       <h1>React Fetch Exercises</h1>
-      <button onClick={() => setPage("bai1")}>Bài 1</button>
+      <button onClick={() =>{ setPage("bai1")}}>Bài 1</button>
       <button onClick={() => setPage("bai2")}>Bài 2</button>
       <button onClick={() => setPage("bai3")}>Bài 3</button>
       <button onClick={() => setPage("bai4")}>Bài 4</button>
